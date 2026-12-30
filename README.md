@@ -206,7 +206,8 @@ the interface this plugin expects: `#version 320 es`, `v_texcoord`, `fragColor`,
 `tex`, and the plugin's own uniforms. `umbriel_sample(uv)` became
 `texture(tex, uv)`; `umbriel_size`, `umbriel_time` and `umbriel_linear_progress`
 became `surface_size`, `time` and `progress`; `umbriel_direction` is baked into
-each file as `+1` for `_open` and `-1` for `_close`. There is no theme palette
-or audio on this side, so palette-driven shaders fall back to their own colours
-and the audio ones were left out. See `CREDITS.md` for authors, and `LICENSES/`
-for the MIT notices.
+each file as `+1` for `_open` and `-1` for `_close`. The border shaders and the
+overlays that declare the palette uniforms follow the theme palette described
+above; other palette-driven shaders fall back to their own colours. There is no
+audio on this side, so the audio-driven ones were left out. See `CREDITS.md` for
+authors, and `LICENSES/` for the MIT notices.

@@ -21,7 +21,7 @@ with HyprWindowShade's border-shader dispatchers.
 Load with:
 
 ```
-hyprctl dispatch 'function() hl.plugin.HyprWindowShade.activebordershader("<path>/effects/heartbeat.glsl") end'
+hyprctl dispatch 'function() hl.plugin.HyprWindowShade.activebordershader("<path>/border/heartbeat.glsl") end'
 ```
 
 Clear with `activebordershader("clear")` wrapped the same way (restores the
