@@ -16,7 +16,8 @@ with HyprWindowShade's border-shader dispatchers.
 - Excluded: `kzzzt-ring` and `spectrum` (they need a live audio feed this
   plugin does not provide).
 - `dual-orbit` keeps its author-designed geometry (`@border 3`, `@padding 14`)
-  verified live; the rest use a 6 px band.
+  verified live. `rainbow` also uses a 3 px band, `lightning` 11 px, `fuse` and
+  `portal-lava` 12 px; the rest use a 6 px band.
 
 Load with:
 
